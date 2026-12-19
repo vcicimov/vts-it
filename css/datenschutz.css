@@ -1,0 +1,28 @@
+/* Datenschutz-Seite – schlankes Stylesheet im Design der Website */
+:root{--bg:#fff;--ink:#1d2733;--mute:#5d6672;--blue:#0059b3;--sky:#00a2ef;--cyan:#00b8ff;--gray:#6d6e71;--line:#d9e2ec;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f151c;--ink:#e8eef5;--mute:#9aa6b4;--blue:#3d9bff;--line:#27333f}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f151c;--ink:#e8eef5;--mute:#9aa6b4;--blue:#3d9bff;--line:#27333f}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 Montserrat,"Segoe UI",Arial,sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+header{border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:84px;gap:16px}
+.bar img{display:block;height:auto}
+.back{font-weight:600;font-size:15px;color:var(--blue);text-decoration:none}
+.back:hover,.back:focus-visible{text-decoration:underline}
+
+main{padding:56px 0 72px}
+h1{font-size:clamp(26px,4vw,36px);font-weight:800;margin:0 0 8px;line-height:1.2}
+h1::after{content:"";display:block;width:84px;height:6px;margin-top:14px;background:linear-gradient(90deg,var(--blue),var(--cyan) 60%,var(--gray) 60%);transform:skewX(-30deg)}
+h2{font-size:18px;margin:30px 0 6px}
+p{color:var(--mute);margin:0 0 10px;font-size:15.5px}
+.lead{margin:18px 0 10px}
+main a{color:var(--blue);font-weight:600}
+strong{color:var(--ink)}
+
+footer{background:#1d2530;color:#c4ccd6;padding:24px 0;font-size:14.5px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+footer a{color:#fff}
